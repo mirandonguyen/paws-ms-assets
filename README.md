@@ -25,7 +25,7 @@ Folder names are the class name in lowercase, spaces become `-`, and `/`, `(` an
 | Hero | `hero` |
 | Angelic Buster | `angelic-buster` |
 | Arch Mage (F/P) | `arch-mage-fp` |
-| F/P Mage (Classic) | `fp-mage` |
+| Mage (Fire/Poison) (Classic) | `mage-firepoison` |
 
 Use lowercase file names without spaces too (e.g. `overview.png`). Empty folders hold a `.gitkeep` so git keeps them;
 it can be deleted once the folder has a real file.
